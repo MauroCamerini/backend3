@@ -16,7 +16,7 @@ https://github.com/MauroCamerini/backend3
 
 Imagen publicada en Docker Hub:
 
-https://hub.docker.com/r/maurocamerini/backend3
+https://hub.docker.com/repository/docker/maurocamerini/backend3
 
 ---
 
@@ -92,13 +92,13 @@ npm run test:coverage
 ## Descargar la imagen
 
 ```bash
-docker pull <usuario>/backend3:latest
+docker pull maurocamerini/backend3:latest
 ```
 
 ## Ejecutar el contenedor
 
 ```bash
-docker run -d -p 3000:3000 --name backend3-container <usuario>/backend3:latest
+docker run -d -p 3000:3000 --name backend3-container maurocamerini/backend3:latest
 ```
 
 La API estará disponible en:
@@ -130,7 +130,12 @@ docker stop backend3-container
 ```bash
 docker rm backend3-container
 ```
+## Pruebas de seguridad
 
+```bash
+docker scout quickview maurocamerini/backend3:latest
+docker scout cves maurocamerini/backend3:latest
+```
 ---
 
 # Ejecutar las pruebas desde el proyecto
